@@ -1,0 +1,19 @@
+{
+  "title": "Lishu-ProtoVoice 1.0: Real-Time Physical Articulatory Vocal Tract & Evolutionary Tonal Proto-Language Engine",
+  "description": "MIT-licensed sub-25ms CPU physical articulatory vocal tract synthesizer, 4-stage evolutionary tonal proto-language ladder, and closed-loop physical air-channel decoder.",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Li, Shu",
+      "affiliation": "Lishu Technologies"
+    }
+  ],
+  "keywords": [
+    "articulatory synthesis",
+    "vocal tract",
+    "proto-language",
+    "physical acoustics",
+    "CPU real-time"
+  ]
+}

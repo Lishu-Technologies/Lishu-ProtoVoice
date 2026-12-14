@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Lishu-ProtoVoice 1.0: Real-Time Physical Articulatory Vocal Tract & Evolutionary Tonal Proto-Language Engine"
+message: "If you use Lishu-ProtoVoice in your research or software, please cite this repository."
+type: software
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+repository-code: "https://github.com/Lishu-Technologies/Lishu-ProtoVoice"
+url: "https://github.lishudijun.com/"
+authors:
+  - family-names: "Li"
+    given-names: "Shu"
+    affiliation: "Lishu Technologies"
+    email: "contact@lishudijun.com"
+keywords:
+  - "articulatory synthesis"
+  - "vocal tract"
+  - "proto-language"
+  - "physical acoustics"
+  - "emergent communication"
